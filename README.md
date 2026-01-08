@@ -2,7 +2,7 @@
 
 **Automated shift scheduling for clinical teams — built for the complexity of hospital operations.**
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-shiftrx.netlify.app-blue?style=flat-square)](https://shiftrx.netlify.app)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_App-blue?style=for-the-badge)](https://shiftrx.netlify.app)
 [![MIT License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 [![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react)](https://react.dev)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-38BDF8?style=flat-square&logo=tailwind-css)](https://tailwindcss.com)
